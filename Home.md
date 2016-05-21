@@ -7,7 +7,9 @@ Built-in이란 우리나라말로 바꾸자면 붙박이장 정도가 될거같�
 
 Python Built-in Function이란 **Python에서 기본적으로 제공하는 함수**들을 통들어 말한다.
 
-이 문서에서는 `Python 3.5.1` Version을 기준으로 설명할 예정이다.
+이 Wiki에서는 `Python 3.5.1` Version을 기준으로 설명할 예정이고
+
+사용법을 모르는 Built-in function들을 주로 정리할 예정이다.
 
 [공식 Docs](https://docs.python.org/3/library/functions.html)를 참고하여 작성하였다.
 
