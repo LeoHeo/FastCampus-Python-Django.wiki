@@ -1,6 +1,5 @@
 ## abs(x)
 
-
 ## 설명
 절대값을 구하는 함수
 int, float을 Argument로 받는다.
