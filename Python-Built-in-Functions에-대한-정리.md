@@ -1,0 +1,1 @@
+Python Built-in Functions에 대한 wiki
