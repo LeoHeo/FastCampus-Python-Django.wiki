@@ -6,3 +6,5 @@
 * [dict()](https://github.com/LeoHeo/FastCampus-Python-Django/wiki/dict())
 * [dir()](https://github.com/LeoHeo/FastCampus-Python-Django/wiki/dir())
 * [divmod()](https://github.com/LeoHeo/FastCampus-Python-Django/wiki/divmod())
+* [enumerate](https://github.com/LeoHeo/FastCampus-Python-Django/wiki/enumerate())
+* [eval](https://github.com/LeoHeo/FastCampus-Python-Django/wiki/eval())
