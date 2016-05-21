@@ -1,8 +1,4 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
-
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+# Python Built-in Functions 설명 & 예제
+* [Python Built-in Function이란?]()
+* [종류](https://github.com/LeoHeo/FastCampus-Python-Django/wiki/%EC%A2%85%EB%A5%98)
+ * [abs](https://github.com/LeoHeo/FastCampus-Python-Django/wiki/abs())
